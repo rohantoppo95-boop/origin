@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Origin Carbon | Farm explorer</title><link rel="stylesheet" href="/explorer.css"><script src="/vendor/aframe-1.7.1.min.js"></script><script src="/explorer.js"></script></head><body>
+<a-scene embedded field-orbit vr-mode-ui="enabled:false" xr-mode-ui="enabled:false" device-orientation-permission-ui="enabled:false" loading-screen="enabled:false" renderer="antialias:true;alpha:true;colorManagement:true;maxCanvasWidth:1800;maxCanvasHeight:1500" shadow="type:pcfsoft">
+  <a-entity id="earth"></a-entity><a-entity id="farm"></a-entity>
+  <a-entity light="type:hemisphere; color:#fff9e7; groundColor:#a69b7e; intensity:1.85"></a-entity>
+  <a-entity position="-11 21 13" light="type:directional; color:#fff1d5; intensity:3.25; castShadow:true; shadowMapWidth:2048; shadowMapHeight:2048; shadowCameraLeft:-16;shadowCameraRight:16;shadowCameraTop:15;shadowCameraBottom:-15;shadowCameraNear:0.5;shadowCameraFar:65;shadowBias:-0.0003;shadowNormalBias:0.024"></a-entity>
+  <a-entity position="7 8 -12" light="type:directional; color:#fcf1d8; intensity:1.15"></a-entity>
+  <a-entity id="floor" position="0 -2.46 0" rotation="-90 0 0" geometry="primitive:plane;width:150;height:150"></a-entity>
+  <a-entity id="farm-camera" camera="fov:34;near:0.1;far:220;active:true"></a-entity>
+</a-scene></body></html>

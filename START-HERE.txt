@@ -1,0 +1,30 @@
+ORIGIN CARBON
+After the harvest
+
+VIEW THE WEBSITE
+
+Extract the ZIP. The dist folder contains the finished website, including its 3D models, images, scripts and fonts.
+
+To view it locally using Python 3, open a terminal in the extracted folder and run
+
+    python3 -m http.server 8000 --bind 127.0.0.1 --directory dist
+
+Open http://localhost:8000 in your browser. On Windows, you can use py -3 in place of python3. Press Ctrl+C in the terminal to stop the preview.
+
+TO HOST THE WEBSITE
+
+Upload the contents of dist to the root of a static web host. Its index.html goes at the site's root, alongside assets, media and models. The built site uses root-relative URLs and needs an HTTP or HTTPS server.
+
+TO EDIT THE PROJECT
+
+Use Node.js 22 or newer with npm. Open a terminal in the extracted folder and run
+
+    cd source
+    npm ci
+    npm start
+
+Open the local URL that Vite prints. To build your changes, run npm run build from the source folder. The updated output is written to source/dist.
+
+The chapter text, crop descriptions and camera positions are in source/public/atlas.json. React components and styles are in source/src. The farm terrain, farm life and biochar models are in source/public/models. Each GLB includes its material textures. Asset generation and rendering scripts are in source/tools.
+
+Third-party license files are supplied in licenses and alongside the A-Frame distribution.
